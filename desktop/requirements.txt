@@ -1,0 +1,10 @@
+customtkinter==5.2.2
+requests==2.32.3
+keyboard==0.13.5
+pyperclip==1.9.0
+sounddevice==0.5.1
+soundfile==0.12.1
+numpy==1.26.4
+pillow==10.4.0
+pystray==0.19.5
+pywin32==306; sys_platform == "win32"
